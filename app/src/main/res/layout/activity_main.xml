@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Операційна: Варіант 17"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/tvCloudStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Статус: Офлайн"
+            android:layout_gravity="end"
+            android:textColor="#FF5722"
+            android:layout_marginBottom="10dp"/>
+
+        <com.github.mikephil.charting.charts.LineChart
+            android:id="@+id/sensorChart"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_marginBottom="16dp"
+            android:background="#FFFFFF"/>
+
+        <TextView
+            android:id="@+id/tvStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:background="#E3F2FD"
+            android:text="Записів: 0\nТиск: 0 Pa\nВологість: 0%"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnToggleFan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Вентилятор: АВТО"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnToggleLights"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Освітлення: АВТО"/>
+
+    </LinearLayout>
+</ScrollView>

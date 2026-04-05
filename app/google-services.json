@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "175443484164",
+    "project_id": "lab7-smart-system-romanyuk",
+    "storage_bucket": "lab7-smart-system-romanyuk.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175443484164:android:fa6673c3fca953e4501f51",
+        "android_client_info": {
+          "package_name": "dev.RomaniukVladyslav.lab7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPtshuqpYRpeH_7FA841Qi7ZxH9Un-YxY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
